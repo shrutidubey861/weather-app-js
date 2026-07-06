@@ -4,6 +4,13 @@ A responsive weather application that provides real-time weather information for
 
 ## 📸 Preview
 
+### Home Page
+
+![Home Page](images/Home_page.png)
+
+### Weather Search
+
+![Weather Search](images/Search_page.png)
 
 ## ✨ Features
 
